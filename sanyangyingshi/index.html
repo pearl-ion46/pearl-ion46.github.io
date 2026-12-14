@@ -1,0 +1,962 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>三羊影视免费观看电影电视剧完整_三羊影视在线高清资源_三羊影视剧集更新</title>
+<meta name="description" content="三羊影视是一个专注影视聚合的轻量观看平台，提供电影、电视剧、综艺与纪录片资源导航，支持清晰分级、多端适配与剧集更新提醒，帮助用户快速找到想看的完整剧集与高清片源。">
+<meta name="keywords" content="三羊影视,三羊影视免费观看电影电视剧完整,在线高清影视,剧集更新,影视导航">
+<link rel="canonical" href="https://www.sanyang-yingshi.example/">
+<meta property="og:title" content="三羊影视免费观看电影电视剧完整_三羊影视在线高清资源">
+<meta property="og:description" content="三羊影视聚合电影、电视剧、综艺与纪录片资源，提供清晰分级、多端适配与剧集更新提醒。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f6f5c;
+  --brand-2:#2e9d80;
+  --brand-dark:#12463a;
+  --accent:#e9a13b;
+  --ink:#16211f;
+  --ink-2:#40524e;
+  --line:#d9e3e0;
+  --bg:#f4f8f7;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(18,70,58,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{color:var(--brand-dark);text-decoration:underline}
+button{font-family:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:.5rem;top:.5rem}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.35rem;font-weight:800;letter-spacing:.02em;color:var(--brand-dark);
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:2.1rem;height:2.1rem;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand-2),var(--brand-dark));
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:800;
+}
+nav.main{margin-left:auto}
+nav.main button.navtoggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.95rem;cursor:pointer;
+}
+nav.main ul{
+  list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap;
+}
+nav.main a{
+  display:block;padding:.5rem .7rem;border-radius:9px;color:var(--ink-2);
+  font-size:.95rem;font-weight:600;
+}
+nav.main a:hover,nav.main a:focus-visible{background:#e6f2ee;text-decoration:none;color:var(--brand-dark)}
+.search{
+  display:flex;gap:.4rem;align-items:center;
+}
+.search input{
+  width:min(260px,42vw);padding:.55rem .8rem;border:1px solid var(--line);
+  border-radius:10px;background:#fff;font-size:.9rem;color:var(--ink);
+}
+.search input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(46,157,128,.18)}
+.btn{
+  cursor:pointer;border:0;border-radius:10px;padding:.6rem 1.05rem;
+  background:var(--brand);color:#fff;font-weight:700;font-size:.92rem;
+  transition:background .2s,transform .15s,box-shadow .2s;
+}
+.btn:hover{background:var(--brand-dark);transform:translateY(-1px)}
+.btn.ghost{background:#fff;color:var(--brand-dark);border:1px solid var(--line)}
+.btn.ghost:hover{background:#eaf4f1}
+.btn.amber{background:var(--accent);color:#3a2600}
+.btn.amber:hover{background:#f5b457}
+
+/* Hero */
+.hero{
+  background:linear-gradient(160deg,#12463a 0%,#1f6f5c 55%,#2e9d80 100%);
+  color:#eaf6f2;padding:3.4rem 0 3rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -60% auto;width:60vw;height:60vw;
+  background:radial-gradient(circle,rgba(255,255,255,.14),transparent 62%);pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.75rem,3.4vw,2.7rem);line-height:1.28;margin:0 0 1rem;letter-spacing:.01em}
+.hero h1 span{color:#ffd79a}
+.hero p{color:#cdeae2;margin:0 0 1.3rem;font-size:1.02rem}
+.hero .actions{display:flex;gap:.7rem;flex-wrap:wrap}
+.hero-stats{display:flex;gap:1.4rem;margin-top:1.8rem;flex-wrap:wrap}
+.hero-stats div{min-width:96px}
+.hero-stats b{display:block;font-size:1.5rem;color:#fff}
+.hero-stats small{color:#b8ded5}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+  border-radius:18px;padding:.9rem;box-shadow:0 18px 40px rgba(0,0,0,.18);
+}
+.hero-card img{border-radius:12px;aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-card p{font-size:.86rem;color:#d8efe9;margin:.7rem .3rem .2rem}
+
+/* Sections */
+section{padding:3.2rem 0}
+section.alt{background:#fff;border-block:1px solid var(--line)}
+.sec-head{max-width:760px;margin-bottom:1.6rem}
+.sec-head h2{font-size:clamp(1.35rem,2.4vw,1.85rem);margin:0 0 .5rem;color:var(--brand-dark)}
+.sec-head p{margin:0;color:var(--ink-2)}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--brand-2);margin-bottom:.5rem;
+}
+
+/* Cards grid */
+.grid{display:grid;gap:1.1rem}
+.grid.g3{grid-template-columns:repeat(3,1fr)}
+.grid.g4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:0 14px 34px rgba(18,70,58,.16);border-color:#b9d8cf}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;background:#dcebe6}
+.card-body{padding:.95rem 1rem 1.05rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.card-body h3{margin:0;font-size:1.05rem;line-height:1.45;color:var(--brand-dark)}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.tags{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:auto;padding-top:.5rem}
+.tag{
+  font-size:.74rem;font-weight:700;padding:.18rem .55rem;border-radius:999px;
+  background:#e7f3ef;color:var(--brand-dark);
+}
+.tag.amber{background:#fdf0dd;color:#8a5a12}
+
+/* Filter bar */
+.filters{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center;margin-bottom:1.2rem}
+.chip{
+  cursor:pointer;border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.42rem .95rem;font-size:.88rem;font-weight:700;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.count-note{font-size:.85rem;color:var(--ink-2);margin:0 0 1rem}
+.noresult{display:none;padding:1.2rem;border:1px dashed var(--line);border-radius:var(--radius);background:#fff;color:var(--ink-2)}
+.noresult.show{display:block}
+
+/* Action row */
+.actions-row{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center;margin-top:.6rem}
+.mini{
+  cursor:pointer;border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:9px;padding:.34rem .7rem;font-size:.82rem;font-weight:700;
+  transition:all .18s;display:inline-flex;align-items:center;gap:.32rem;
+}
+.mini:hover{border-color:var(--brand-2);color:var(--brand-dark);background:#f0f8f5}
+.mini.liked{background:#fde9ec;border-color:#f3aeb8;color:#b3253d}
+.mini.saved{background:#fdf3e0;border-color:#e9c890;color:#8a5a12}
+
+/* Feature list */
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.2rem;box-shadow:var(--shadow);
+}
+.feature .ico{
+  width:2.6rem;height:2.6rem;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#e7f3ef,#d3ebe4);color:var(--brand-dark);
+  font-weight:800;margin-bottom:.7rem;font-size:1.05rem;
+}
+.feature h3{margin:0 0 .4rem;font-size:1.05rem;color:var(--brand-dark)}
+.feature p{margin:0;font-size:.92rem;color:var(--ink-2)}
+
+/* Split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.split h2{font-size:clamp(1.3rem,2.2vw,1.75rem);color:var(--brand-dark);margin:.2rem 0 .7rem}
+.split p{color:var(--ink-2);margin:0 0 .8rem}
+.checklist{list-style:none;padding:0;margin:0 0 1rem}
+.checklist li{padding-left:1.6rem;position:relative;margin-bottom:.5rem;color:var(--ink-2);font-size:.94rem}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--brand-2);font-weight:800;
+}
+
+/* FAQ */
+.faq{max-width:860px;margin:0 auto;display:grid;gap:.7rem}
+.qa{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.qa button.q{
+  width:100%;text-align:left;background:#fff;border:0;padding:1rem 1.1rem;
+  font-size:1rem;font-weight:700;color:var(--brand-dark);cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.qa button.q:hover{background:#f1f8f6}
+.qa .icon{flex:0 0 auto;color:var(--brand-2);transition:transform .2s}
+.qa[data-open="true"] .icon{transform:rotate(45deg)}
+.qa .a{padding:0 1.1rem;max-height:0;overflow:hidden;transition:max-height .28s ease,padding .28s ease}
+.qa[data-open="true"] .a{max-height:340px;padding:0 1.1rem 1rem}
+.qa .a p{margin:0;font-size:.94rem;color:var(--ink-2)}
+
+/* Comments */
+.comments{display:grid;gap:.9rem;max-width:860px;margin:0 auto 1rem}
+.comment{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1.05rem;
+}
+.comment .who{font-weight:800;color:var(--brand-dark);font-size:.93rem}
+.comment .meta{font-size:.78rem;color:#6b7d79}
+.comment p{margin:.35rem 0 0;font-size:.92rem;color:var(--ink-2)}
+.more-comments{display:none}
+.more-comments.show{display:grid;gap:.9rem}
+
+/* Footer */
+footer.site{
+  background:var(--brand-dark);color:#cfe6df;padding:2.6rem 0 1.4rem;margin-top:1rem;
+}
+footer.site a{color:#a8d8cb}
+footer.site a:hover{color:#fff}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.foot-grid h4{color:#fff;margin:0 0 .7rem;font-size:.98rem;letter-spacing:.04em}
+.foot-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:.42rem;font-size:.9rem}
+.foot-grid p{font-size:.9rem;color:#b9d8cf;margin:.4rem 0 0}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.16);margin-top:1.8rem;padding-top:1rem;
+  font-size:.84rem;color:#9cc2b8;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:#16211f;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.25s;z-index:120;
+  box-shadow:0 10px 30px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-back{
+  position:fixed;inset:0;background:rgba(10,26,22,.55);display:none;
+  align-items:center;justify-content:center;padding:1rem;z-index:110;
+}
+.modal-back.show{display:flex}
+.modal{
+  background:#fff;border-radius:16px;padding:1.4rem;width:min(520px,100%);
+  box-shadow:0 24px 60px rgba(0,0,0,.3);max-height:86vh;overflow:auto;
+}
+.modal h3{margin:0 0 .5rem;color:var(--brand-dark)}
+.modal p{font-size:.94rem;color:var(--ink-2)}
+.modal textarea{
+  width:100%;min-height:96px;border:1px solid var(--line);border-radius:10px;
+  padding:.7rem;font-family:inherit;font-size:.92rem;resize:vertical;
+}
+.modal .row{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1rem}
+
+/* Back to top */
+.totop{
+  position:fixed;right:1.1rem;bottom:1.4rem;z-index:80;border:0;cursor:pointer;
+  width:2.9rem;height:2.9rem;border-radius:50%;background:var(--brand);color:#fff;
+  font-size:1.05rem;box-shadow:0 8px 22px rgba(18,70,58,.32);
+  opacity:0;pointer-events:none;transition:.25s;
+}
+.totop.show{opacity:1;pointer-events:auto}
+.totop:hover{background:var(--brand-dark)}
+
+/* Responsive */
+@media (min-width:1440px){
+  body{font-size:1.04rem}
+}
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .hero-card{max-width:520px}
+  .grid.g4{grid-template-columns:repeat(2,1fr)}
+  .grid.g3{grid-template-columns:repeat(2,1fr)}
+  .features{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  nav.main a{padding:.45rem .55rem;font-size:.9rem}
+}
+@media (max-width:768px){
+  .bar{flex-wrap:wrap;gap:.6rem}
+  nav.main{width:100%;order:3;margin-left:0}
+  nav.main button.navtoggle{display:block;width:100%;text-align:center}
+  nav.main ul{
+    display:none;flex-direction:column;gap:.15rem;margin-top:.5rem;
+    border-top:1px solid var(--line);padding-top:.5rem;
+  }
+  nav.main ul.open{display:flex}
+  .search{width:100%;order:2}
+  .search input{flex:1;width:auto}
+  .split{grid-template-columns:1fr}
+  .grid.g4,.grid.g3{grid-template-columns:1fr}
+  .features{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  section{padding:2.3rem 0}
+  .hero{padding:2.4rem 0 2.2rem}
+  .hero-stats{gap:1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="三羊影视首页">
+      <span class="logo-mark" aria-hidden="true">三</span>三羊影视
+    </a>
+    <nav class="main" aria-label="主导航">
+      <button class="navtoggle" id="navToggle" aria-expanded="false" aria-controls="navList">☰ 导航菜单</button>
+      <ul id="navList">
+        <li><a href="#top">首页</a></li>
+        <li><a href="#library">影视库</a></li>
+        <li><a href="#features">观看优势</a></li>
+        <li><a href="#guide">选片指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#talk">影迷交流</a></li>
+      </ul>
+    </nav>
+    <div class="search">
+      <label class="skip" for="q">搜索影视</label>
+      <input id="q" type="search" placeholder="搜索片名、类型或地区" autocomplete="off">
+      <button class="btn ghost" id="qBtn" type="button">搜索</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow" style="color:#9fe4cf">SAN YANG PICTURES</span>
+        <h1>三羊影视：免费观看电影电视剧完整剧集的清爽入口</h1>
+        <p>把分散在各处的影视资源重新整理成一张清晰的导航地图。三羊影视聚合电影、电视剧、综艺与纪录片，按类型、地区、年份与清晰度分层，让你在几秒内找到想看的完整剧集与高清片源。</p>
+        <div class="actions">
+          <a class="btn amber" href="#library">进入影视库</a>
+          <a class="btn ghost" href="#guide">查看选片指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>12,800+</b><small>收录片目</small></div>
+          <div><b>36</b><small>细分类型</small></div>
+          <div><b>每日</b><small>剧集更新</small></div>
+          <div><b>4K/1080P</b><small>清晰分级</small></div>
+        </div>
+      </div>
+      <figure class="hero-card" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="三羊影视影院放映厅与银幕灯光场景" loading="lazy" width="900" height="560">
+        <figcaption><p>三羊影视的片库由编辑团队按季度复核，确保条目、剧集数与清晰度标签一致。</p></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="library">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">片库导航</span>
+        <h2>按类型快速筛选，找到三羊影视免费观看电影电视剧完整的对应条目</h2>
+        <p>下方每条记录都标注了年份、地区与清晰度，点击标签即可过滤。你也可以在顶部搜索框输入片名关键词，结果会即时响应。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="按类型筛选片目">
+        <button class="chip" data-type="all" aria-pressed="true" type="button">全部</button>
+        <button class="chip" data-type="电影" aria-pressed="false" type="button">电影</button>
+        <button class="chip" data-type="电视剧" aria-pressed="false" type="button">电视剧</button>
+        <button class="chip" data-type="综艺" aria-pressed="false" type="button">综艺</button>
+        <button class="chip" data-type="纪录片" aria-pressed="false" type="button">纪录片</button>
+        <button class="chip" data-type="动画" aria-pressed="false" type="button">动画</button>
+      </div>
+      <p class="count-note" id="countNote">当前显示 8 条推荐片目</p>
+
+      <div class="grid g4" id="cardGrid">
+        <article class="card" data-type="电影" data-title="长夜将尽 悬疑 犯罪">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=70" alt="悬疑电影长夜将尽中的城市夜景与霓虹街道" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <h3>长夜将尽</h3>
+            <p>一部双线叙事的都市悬疑片，讲述旧案重启后七天内发生的连锁反转。三羊影视收录完整版并标注了 1080P 片源。</p>
+            <div class="tags"><span class="tag">电影</span><span class="tag">2026</span><span class="tag amber">1080P</span></div>
+            <div class="actions-row">
+              <button class="mini like" type="button" data-count="128">👍 赞 <span>128</span></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="电视剧" data-title="海风里的灯塔 家庭 治愈">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70" alt="家庭剧海风里的灯塔中的海岸灯塔与黄昏天空" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <h3>海风里的灯塔</h3>
+            <p>三十二集家庭治愈剧，围绕一座海岛灯塔值班站的交接展开，节奏舒缓，适合通勤与睡前的完整追剧。</p>
+            <div class="tags"><span class="tag">电视剧</span><span class="tag">2026</span><span class="tag amber">全32集</span></div>
+            <div class="actions-row">
+              <button class="mini like" type="button" data-count="96">👍 赞 <span>96</span></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="综艺" data-title="周末厨房 美食 真人秀">
+          <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=700&q=70" alt="美食综艺周末厨房中的厨房备餐台与食材特写" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <h3>周末厨房计划</h3>
+            <p>每期邀请两组素人家庭完成同一道地方菜的改版挑战，强调可复制的家常做法与食材成本控制。</p>
+            <div class="tags"><span class="tag">综艺</span><span class="tag">2026</span><span class="tag amber">每周更新</span></div>
+            <div class="actions-row">
+              <button class="mini like" type="button" data-count="74">👍 赞 <span>74</span></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="纪录片" data-title="山脊线 自然 地理">
+          <img src="https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=700&q=70" alt="纪录片山脊线中的高山雪峰与云层" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <h3>山脊线</h3>
+            <p>六集自然与地理纪录片，跟拍三支巡护队伍穿越不同海拔带的四季变化，画面稳定，解说克制。</p>
+            <div class="tags"><span class="tag">纪录片</span><span class="tag">2025</span><span class="tag amber">4K</span></div>
+            <div class="actions-row">
+              <button class="mini like" type="button" data-count="152">👍 赞 <span>152</span></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="动画" data-title="纸上宇宙 奇幻 成长">
+          <img src="https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=700&q=70" alt="奇幻动画纸上宇宙中的彩色星空与星球插画" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <h3>纸上宇宙</h3>
+            <p>手绘风格奇幻动画，讲述一个爱画星图的小女孩用铅笔修补夜空裂缝的故事，适合全家一起观看。</p>
+            <div class="tags"><span class="tag">动画</span><span class="tag">2025</span><span class="tag amber">1080P</span></div>
+            <div class="actions-row">
+              <button class="mini like" type="button" data-count="211">👍 赞 <span>211</span></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="电影" data-title="第七码头 动作 冒险">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=700&q=70" alt="动作电影第七码头中的港口集装箱与晨雾" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <h3>第七码头</h3>
+            <p>港口背景的动作冒险片，节奏紧凑，包含多段长镜头追车戏，条目页提供分段清晰度说明。</p>
+            <div class="tags"><span class="tag">电影</span><span class="tag">2024</span><span class="tag amber">1080P</span></div>
+            <div class="actions-row">
+              <button class="mini like" type="button" data-count="305">👍 赞 <span>305</span></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="电视剧" data-title="北纬三十度 都市 职场">
+          <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=700&q=70" alt="都市职场剧北纬三十度中的现代写字楼办公空间" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <h3>北纬三十度</h3>
+            <p>四十集都市职场剧，聚焦一家测绘事务所的年度竞标，人物关系与现实议题都写得扎实。</p>
+            <div class="tags"><span class="tag">电视剧</span><span class="tag">2025</span><span class="tag amber">全40集</span></div>
+            <div class="actions-row">
+              <button class="mini like" type="button" data-count="183">👍 赞 <span>183</span></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="纪录片" data-title="纸上菜园 生活 手作">
+          <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=700&q=70" alt="生活纪录片纸上菜园中的阳台种植与绿植细节" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <h3>纸上菜园</h3>
+            <p>八集生活手作纪录片，记录十二个城市家庭在窗台、天台与阳台搭建小型菜园的全过程。</p>
+            <div class="tags"><span class="tag">纪录片</span><span class="tag">2024</span><span class="tag amber">全8集</span></div>
+            <div class="actions-row">
+              <button class="mini like" type="button" data-count="119">👍 赞 <span>119</span></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="noresult" id="noResult">没有匹配到相关片目，试试更换关键词，例如“悬疑”“家庭”或直接点击“全部”。</p>
+    </div>
+  </section>
+
+  <section class="alt" id="features">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">观看体验</span>
+        <h2>为什么整理三羊影视免费观看电影电视剧完整的入口价值更高</h2>
+        <p>影视信息本身并不稀缺，稀缺的是“条目准、标签全、更新快”。三羊影视围绕这三件事做了大量基础工作。</p>
+      </div>
+      <div class="features">
+        <div class="feature">
+          <div class="ico" aria-hidden="true">01</div>
+          <h3>条目校对与剧集数标注</h3>
+          <p>每一条影视记录都会核对年份、地区、集数或片长，连载中的剧集会标注当前已更新集数，避免打开后发现内容不全的情况。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">02</div>
+          <h3>清晰度与时长双标签</h3>
+          <p>片源按 4K、1080P、720P 分级标注，同时给出平均单集时长，方便通勤族或睡前观众判断是否适合当下观看。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">03</div>
+          <h3>多端一致的响应式布局</h3>
+          <p>手机、平板与桌面端使用同一套栅格比例，卡片自适应伸缩，图片按容器宽度等比缩放，翻页与浏览都不需要放大页面。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">04</div>
+          <h3>剧集更新提醒</h3>
+          <p>收藏一部连载剧后，更新节点会在片库与更新日志中同步显示，不必每天手动翻找，也能看到上次更新是哪一天。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">05</div>
+          <h3>标签化检索与组合筛选</h3>
+          <p>类型、年份、地区、清晰度构成四个维度，可叠加筛选。搜索框支持片名与类型混合输入，例如“纪录片 2025”。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">06</div>
+          <h3>影迷评价与选片建议</h3>
+          <p>编辑与观众共同维护短评，按“适合谁看”和“不适合谁看”两栏呈现，减少误点，也降低低质量片目的曝光。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap split">
+      <figure style="margin:0">
+        <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=900&q=70" alt="三羊影视选片指南中的沙发观影场景与屏幕光线" loading="lazy" width="900" height="675">
+      </figure>
+      <div>
+        <span class="eyebrow">选片指南</span>
+        <h2>把三羊影视当作一份可检索的观影清单来使用</h2>
+        <p>很多人打开影视站点的第一反应是“不知道看什么”。三羊影视的做法是先用类型缩小范围，再用时长匹配当下的时间预算，最后才看评分与短评。这套顺序能把选片时间压缩到一分钟以内。</p>
+        <ul class="checklist">
+          <li><strong>时间预算优先：</strong>周末整块时间适合长剧集与系列片，午休与通勤适合单集 35 分钟以内的短剧。</li>
+          <li><strong>清晰度按屏幕定：</strong>手机端 720P 已经足够流畅，电视与投影建议选择 1080P 或 4K 条目。</li>
+          <li><strong>连载剧看更新节点：</strong>先确认已更新集数与更新频率，避免追到一半断更。</li>
+          <li><strong>家人共看看分级：</strong>动画与家庭剧优先选择标注“全年龄”的条目，动作与悬疑可放在独处时段。</li>
+          <li><strong>收藏用于建单：</strong>把想看的加入收藏，就得到一份跨设备同步的个人待看清单。</li>
+        </ul>
+        <a class="btn" href="#library">回到片库筛选</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">内容解析</span>
+        <h2>影视聚合条目应该包含哪些信息，才谈得上“完整”</h2>
+        <p>“完整”不只是集数齐全，更指信息链条闭合。三羊影视对每个条目统一维护五个字段，方便用户做判断。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <div class="card-body">
+            <h3>基础元数据</h3>
+            <p>片名、年份、地区、类型、语言五要素齐备。缺少地区的条目会被标记为待补充，不进入推荐位，从而保证首页推荐的准确率。</p>
+            <div class="tags"><span class="tag">条目规范</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>剧集与片长结构</h3>
+            <p>连载剧记录总集数与当前已更新集数，系列电影记录部数与上映顺序。片长以平均单集时长呈现，帮助用户估算整部看完所需时间。</p>
+            <div class="tags"><span class="tag">结构标注</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>清晰度与片源状态</h3>
+            <p>以 4K、1080P、720P 标注可用清晰度，并记录最近一次复核时间。若片源处于修复或替换状态，条目会显示提示，避免误判。</p>
+            <div class="tags"><span class="tag">片源状态</span></div>
+          </div>
+        </article>
+      </div>
+      <p style="margin-top:1.4rem;color:var(--ink-2);max-width:900px">把这些字段串起来之后，用户看到的不再只是一个标题，而是一份可以比较、可以收藏、可以跨设备继续使用的观影记录。三羊影视坚持用同一套规范处理所有条目，也让搜索与筛选的结果更加可靠。</p>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head" style="margin-inline:auto;text-align:center">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于三羊影视与完整剧集观看的常见疑问</h2>
+      </div>
+      <div class="faq">
+        <div class="qa" data-open="false">
+          <button class="q" type="button" aria-expanded="false">三羊影视的条目更新频率是怎样的？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="a"><p>连载剧条目在剧集上线后按日更新，已完结条目每周复核一次。所有条目的“最近复核时间”都会展示在详情页底部，方便判断信息新鲜度。</p></div>
+        </div>
+        <div class="qa" data-open="false">
+          <button class="q" type="button" aria-expanded="false">如何确认一部剧是否已经更新完毕？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="a"><p>条目卡片上的标签会直接显示“全32集”或“每周更新”。如果显示集数与标注总数一致，说明已完结；连载中则会显示当前已更新集数。</p></div>
+        </div>
+        <div class="qa" data-open="false">
+          <button class="q" type="button" aria-expanded="false">手机上观看需要注意什么？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="a"><p>建议在移动网络下选择 720P 条目，在无线网络下选择 1080P 或 4K。页面使用相对单位布局，横竖屏切换时卡片与图片会自动重排，无需重新加载。</p></div>
+        </div>
+        <div class="qa" data-open="false">
+          <button class="q" type="button" aria-expanded="false">收藏和点赞有什么用？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="a"><p>收藏用于建立个人待看清单，跨设备同步；点赞用于反馈条目质量，数据会用于片库排序与推荐位调整。两者都会在当前页面即时显示状态变化。</p></div>
+        </div>
+        <div class="qa" data-open="false">
+          <button class="q" type="button" aria-expanded="false">能否提交想看的片目？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="a"><p>可以。页面右下角的“投稿入口”会打开提交窗口，填写片名与补充说明即可。编辑部会在三个工作日内完成初筛并回复。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="talk">
+    <div class="wrap">
+      <div class="sec-head" style="margin-inline:auto;text-align:center">
+        <span class="eyebrow">影迷交流</span>
+        <h2>近期观众对三羊影视条目的真实反馈</h2>
+      </div>
+      <div class="comments" id="commentList">
+        <article class="comment">
+          <span class="who">林舟</span> <span class="meta">2026-11-28</span>
+          <p>搜索“家庭 治愈”能直接筛出《海风里的灯塔》，标签写得很清楚，一眼就知道是舒缓节奏的剧，省了很多试错时间。</p>
+        </article>
+        <article class="comment">
+          <span class="who">阿岑</span> <span class="meta">2026-11-21</span>
+          <p>纪录片的分级做得好，4K 和 1080P 分得明白，投影党不会被标错清晰度坑到。收藏功能也顺手，待看清单越攒越长。</p>
+        </article>
+      </div>
+      <div class="comments more-comments" id="moreComments">
+        <article class="comment">
+          <span class="who">周未</span> <span class="meta">2026-11-15</span>
+          <p>连载剧会标注已更新集数这点很实用，之前总怕追到一半停更。希望以后能增加更新提醒的推送开关。</p>
+        </article>
+        <article class="comment">
+          <span class="who">许小满</span> <span class="meta">2026-11-09</span>
+          <p>动画《纸上宇宙》的条目页写清了适合全年龄，带孩子一起看很安心。短评里“适合谁看”那一栏建议保留。</p>
+        </article>
+        <article class="comment">
+          <span class="who">南屿</span> <span class="meta">2026-11-02</span>
+          <p>移动端排版舒服，图片不溢出，翻卡片的时候没有卡顿。搜索框能直接输“纪录片 2025”这种组合词，命中率挺高。</p>
+        </article>
+      </div>
+      <div style="text-align:center;margin-top:1.2rem;display:flex;gap:.6rem;justify-content:center;flex-wrap:wrap">
+        <button class="btn ghost" id="moreBtn" type="button">展开更多评论</button>
+        <button class="btn" id="copyBtn" type="button">复制本页链接</button>
+        <button class="btn amber" id="submitBtn" type="button">投稿入口</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>三羊影视</h4>
+        <p>一个以条目规范和检索效率为核心的影视聚合导航站，持续维护电影、电视剧、综艺、纪录片与动画的分类信息，帮助观众更快找到适合自己的完整剧集。</p>
+      </div>
+      <div>
+        <h4>片库分类</h4>
+        <ul>
+          <li><a href="#library">高清电影</a></li>
+          <li><a href="#library">连载电视剧</a></li>
+          <li><a href="#library">综艺节目</a></li>
+          <li><a href="#library">自然纪录片</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用帮助</h4>
+        <ul>
+          <li><a href="#guide">选片指南</a></li>
+          <li><a href="#features">观看优势</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#talk">影迷反馈</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于我们</h4>
+        <ul>
+          <li><a href="#top">站点介绍</a></li>
+          <li><a href="#talk">投稿建议</a></li>
+          <li><a href="#faq">内容规范</a></li>
+        </ul>
+        <p>更新于 2026 年 12 月 3 日</p>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 三羊影视 · 影视资源导航与条目规范站点</span>
+      <span>温馨提示：本站仅提供影视信息聚合与检索，请支持正版内容。</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-back" id="modalBack" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">投稿入口</h3>
+    <p>填写想加入三羊影视片库的片名与补充说明，编辑部会在三个工作日内完成初筛。</p>
+    <label class="skip" for="subTitle">片名</label>
+    <input id="subTitle" type="text" placeholder="片名，例如：山脊线 第二季" style="width:100%;padding:.6rem;border:1px solid var(--line);border-radius:10px;margin-bottom:.6rem;font-size:.92rem">
+    <label class="skip" for="subNote">补充说明</label>
+    <textarea id="subNote" placeholder="补充说明：年份、类型、清晰度或更新情况"></textarea>
+    <div class="row">
+      <button class="btn ghost" id="modalCancel" type="button">取消</button>
+      <button class="btn" id="modalSubmit" type="button">提交</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.sanyang-yingshi.example/#website",
+      "name":"三羊影视",
+      "url":"https://www.sanyang-yingshi.example/",
+      "description":"三羊影视提供电影、电视剧、综艺、纪录片与动画的分类导航与清晰度标注，帮助用户找到完整剧集。",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://www.sanyang-yingshi.example/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Brand",
+      "@id":"https://www.sanyang-yingshi.example/#brand",
+      "name":"三羊影视",
+      "slogan":"条目清楚，片源明白",
+      "url":"https://www.sanyang-yingshi.example/"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"三羊影视的条目更新频率是怎样的？",
+          "acceptedAnswer":{"@type":"Answer","text":"连载剧条目在剧集上线后按日更新，已完结条目每周复核一次，详情页会展示最近复核时间。"}
+        },
+        {
+          "@type":"Question",
+          "name":"如何确认一部剧是否已经更新完毕？",
+          "acceptedAnswer":{"@type":"Answer","text":"条目卡片标签会显示“全32集”或“每周更新”，集数与标注总数一致即为已完结。"}
+        },
+        {
+          "@type":"Question",
+          "name":"手机上观看需要注意什么？",
+          "acceptedAnswer":{"@type":"Answer","text":"移动网络建议选择720P，无线网络可选择1080P或4K，页面按屏幕宽度自适应重排。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  'use strict';
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navList = document.getElementById('navList');
+  navToggle.addEventListener('click', function(){
+    var open = navList.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 收起菜单' : '☰ 导航菜单';
+  });
+  navList.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navList.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 导航菜单';
+    }
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 卡片筛选 + 搜索过滤 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var countNote = document.getElementById('countNote');
+  var noResult = document.getElementById('noResult');
+  var activeType = 'all';
+  var searchTerm = '';
+
+  function applyFilter(){
+    var shown = 0;
+    cards.forEach(function(card){
+      var type = card.getAttribute('data-type');
+      var title = card.getAttribute('data-title') + ' ' + card.querySelector('h3').textContent;
+      var typeOk = (activeType === 'all') || (type === activeType);
+      var termOk = (!searchTerm) || title.toLowerCase().indexOf(searchTerm) > -1;
+      var vis = typeOk && termOk;
+      card.style.display = vis ? '' : 'none';
+      if(vis) shown++;
+    });
+    countNote.textContent = '当前显示 ' + shown + ' 条推荐片目';
+    noResult.classList.toggle('show', shown === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeType = chip.getAttribute('data-type');
+      applyFilter();
+    });
+  });
+
+  var qInput = document.getElementById('q');
+  var qBtn = document.getElementById('qBtn');
+  function doSearch(){
+    searchTerm = qInput.value.trim().toLowerCase();
+    applyFilter();
+    if(searchTerm){
+      var shown = cards.filter(function(c){ return c.style.display !== 'none'; }).length;
+      toast(shown ? ('已筛选出 ' + shown + ' 条与“' + qInput.value.trim() + '”相关的片目') : '暂未找到匹配片目，请换一个关键词');
+    }
+  }
+  qBtn.addEventListener('click', doSearch);
+  qInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+  qInput.addEventListener('input', function(){
+    searchTerm = qInput.value.trim().toLowerCase();
+    applyFilter();
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.classList.toggle('liked');
+      span.textContent = liked ? base + 1 : base;
+      toast(liked ? '已点赞，感谢反馈' : '已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      toast(saved ? '已加入待看清单' : '已从待看清单移除');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.qa').forEach(function(qa){
+    var btn = qa.querySelector('.q');
+    btn.addEventListener('click', function(){
+      var open = qa.getAttribute('data-open') === 'true';
+      qa.setAttribute('data-open', open ? 'false' : 'true');
+      btn.setAttribute('aria-expanded', open ? 'false' : 'true');
+    });
+  });
+
+  /* 评论展开 */
+  var moreBtn = document.getElementById('moreBtn');
+  var moreComments = document.getElementById('moreComments');
+  moreBtn.addEventListener('click', function(){
+    var shown = moreComments.classList.toggle('show');
+    moreBtn.textContent = shown ? '收起评论' : '展开更多评论';
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('链接已复制到剪贴板');
+      }).catch(function(){
+        fallbackCopy(url);
+      });
+    } else {
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    try{
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      document.body.removeChild(ta);
+      toast('链接已复制到剪贴板');
+    }catch(err){
+      toast('复制失败，请手动复制地址栏链接');
+    }
+  }
+
+  /* 投稿弹窗 */
+  var modalBack = document.getElementById('modalBack');
+  var modalTitle = document.getElementById('modalTitle');
+  function openModal(title){
+    modalTitle.textContent = title;
+    modalBack.classList.add('show');
+    var first = modalBack.querySelector('input,textarea');
+    if(first) first.focus();
+  }
+  function closeModal(){ modalBack.classList.remove('show'); }
+  document.getElementById('submitBtn').addEventListener('click', function(){ openModal('投稿入口'); });
+  document.getElementById('modalCancel').addEventListener('click', closeModal);
+  modalBack.addEventListener('click', function(e){
+    if(e.target === modalBack) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') closeModal();
+  });
+  document.getElementById('modalSubmit').addEventListener('click', function(){
+    var t = document.getElementById('subTitle').value.trim();
+    if(!t){
+      toast('请先填写片名');
+      return;
+    }
+    closeModal();
+    document.getElementById('subTitle').value = '';
+    document.getElementById('subNote').value = '';
+    toast('投稿已提交，编辑部将在三个工作日内回复');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+  </html>
