@@ -1,0 +1,846 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>万花楼论坛_城市生活交流社区_本地同城话题讨论</title>
+<meta name="description" content="万花楼论坛是面向城市生活的综合交流社区，提供同城话题讨论、生活经验分享、活动召集与便民信息，注册即可参与万花楼论坛每日热门话题。">
+<meta name="keywords" content="万花楼论坛,城市生活,同城交流,本地话题,社区论坛">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="万花楼论坛_城市生活交流社区">
+<meta property="og:description" content="万花楼论坛，城市生活交流社区，同城话题、生活经验、活动召集与便民信息一站式交流。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f6f6b;
+  --brand-deep:#134a48;
+  --brand-soft:#e6f2f1;
+  --accent:#c9762f;
+  --accent-soft:#fdf1e5;
+  --ink:#1b2a2e;
+  --ink-2:#40585d;
+  --line:#d7e2e1;
+  --bg:#f5f9f8;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(19,74,72,.08);
+  --shadow-lg:0 14px 40px rgba(19,74,72,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(.94rem,.6vw + .78rem,1.02rem);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.5rem,3.6vw,2.4rem)}
+h2{font-size:clamp(1.25rem,2.4vw,1.75rem)}
+h3{font-size:clamp(1.05rem,1.6vw,1.22rem)}
+p{margin:0 0 1em}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 clamp(1rem,3vw,2rem)}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(245,249,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;letter-spacing:.02em;color:var(--brand-deep)}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:700;
+}
+.logo small{display:block;font-size:.64rem;font-weight:500;color:var(--ink-2);letter-spacing:.12em}
+.menu-toggle{
+  display:none;border:1px solid var(--line);background:var(--card);
+  border-radius:10px;padding:.45rem .7rem;font-size:.85rem;color:var(--ink);cursor:pointer
+}
+.nav ul{list-style:none;display:flex;gap:.3rem;margin:0;padding:0;flex-wrap:wrap}
+.nav a{display:block;padding:.4rem .7rem;border-radius:9px;font-size:.92rem;color:var(--ink-2)}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+.nav a.is-active{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#0d3a38 0%,#1f6f6b 55%,#2e8b83 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(201,118,47,.35),transparent 55%);
+  pointer-events:none
+}
+.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1rem,3vw,2.5rem);align-items:center;padding:clamp(2.2rem,6vw,4.2rem) 0}
+.hero h1{color:#fff}
+.hero h1 span{color:#ffe1c2}
+.hero-lead{font-size:1.02rem;color:#dff1ef;max-width:34em}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.2rem}
+.btn{
+  display:inline-block;padding:.6rem 1.15rem;border-radius:999px;font-weight:600;font-size:.92rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(201,118,47,.35)}
+.btn-primary:hover{background:#b5661f;color:#fff;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff;text-decoration:none;transform:translateY(-2px)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:1.5rem}
+.hero-stats div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:12px;padding:.6rem .5rem;text-align:center}
+.hero-stats b{display:block;font-size:1.15rem;color:#ffe1c2}
+.hero-stats span{font-size:.72rem;color:#d3e9e7}
+.hero-figure{border-radius:20px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.3);border:1px solid rgba(255,255,255,.25)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+
+/* sections */
+section{padding:clamp(2rem,5vw,3.6rem) 0}
+.section-head{max-width:46em;margin-bottom:1.6rem}
+.section-head p{color:var(--ink-2);margin-bottom:0}
+.eyebrow{display:inline-block;font-size:.75rem;font-weight:700;letter-spacing:.16em;color:var(--accent);background:var(--accent-soft);padding:.25rem .7rem;border-radius:999px;margin-bottom:.7rem}
+
+/* boards grid */
+.board-tools{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:1.1rem}
+.search-input{
+  flex:1 1 240px;min-width:0;padding:.55rem .85rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.92rem;background:var(--card);color:var(--ink)
+}
+.search-input::placeholder{color:#8aa0a3}
+.chips{display:flex;gap:.45rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);
+  border-radius:999px;padding:.32rem .85rem;font-size:.82rem;cursor:pointer;transition:.18s
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-pressed="true"],.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff}
+.board-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.05rem 1.1rem;
+  box-shadow:var(--shadow);transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+  display:flex;flex-direction:column
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:#bcd6d4}
+.card h3{margin-bottom:.35rem;font-size:1.05rem}
+.card p{color:var(--ink-2);font-size:.9rem;margin-bottom:.8rem}
+.card .meta{font-size:.78rem;color:#6f8a8d;display:flex;gap:.7rem;flex-wrap:wrap;margin-bottom:.7rem}
+.tag{display:inline-block;font-size:.72rem;color:var(--brand-deep);background:var(--brand-soft);border-radius:6px;padding:.12rem .5rem;margin:0 .3rem .3rem 0}
+.card-actions{display:flex;gap:.5rem;padding-top:.6rem;border-top:1px dashed var(--line);margin-top:auto}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:9px;padding:.3rem .6rem;font-size:.8rem;
+  color:var(--ink-2);cursor:pointer;display:inline-flex;align-items:center;gap:.3rem;transition:.16s
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-deep);background:var(--brand-soft)}
+.icon-btn.is-liked{background:#fdecec;border-color:#e2a1a1;color:#b34a4a}
+.icon-btn.is-saved{background:var(--accent-soft);border-color:#e7bd94;color:#a5601f}
+.no-result{display:none;padding:1.2rem;text-align:center;color:var(--ink-2);background:var(--card);border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* intro two col */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.2rem,3vw,2.6rem);align-items:center}
+.figure-frame{border-radius:18px;overflow:hidden;box-shadow:var(--shadow-lg);border:1px solid var(--line)}
+.figure-frame img{aspect-ratio:5/4;object-fit:cover;width:100%}
+.list-clean{list-style:none;padding:0;margin:1rem 0 0}
+.list-clean li{position:relative;padding-left:1.6rem;margin-bottom:.6rem;color:var(--ink-2)}
+.list-clean li::before{
+  content:"";position:absolute;left:.15rem;top:.62em;width:.6rem;height:.6rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent))
+}
+
+/* numbers */
+.numbers{background:var(--brand-deep);color:#e9f5f4}
+.numbers .eyebrow{background:rgba(255,255,255,.14);color:#ffe1c2}
+.numbers h2{color:#fff}
+.number-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1rem;margin-top:1.4rem}
+.number-item{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:var(--radius);padding:1.1rem}
+.number-item b{display:block;font-size:clamp(1.5rem,3vw,2rem);color:#ffe1c2;line-height:1.2}
+.number-item span{font-size:.84rem;color:#c9e3e1}
+
+/* stories */
+.story-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.1rem}
+.story{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s
+}
+.story:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+.story img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.story-body{padding:1rem 1.1rem;display:flex;flex-direction:column;flex:1}
+.story-body h3{font-size:1.02rem}
+.story-body p{font-size:.88rem;color:var(--ink-2)}
+.story-foot{display:flex;justify-content:space-between;align-items:center;font-size:.78rem;color:#6f8a8d;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line)}
+.author-btn{border:none;background:none;color:var(--brand-deep);font-size:.78rem;cursor:pointer;padding:0;text-decoration:underline}
+.link-copy{border:1px solid var(--line);background:#fff;border-radius:8px;font-size:.75rem;padding:.2rem .5rem;color:var(--ink-2);cursor:pointer}
+.link-copy:hover{border-color:var(--brand);color:var(--brand-deep)}
+
+/* guide / faq */
+.faq{display:grid;gap:.7rem;max-width:820px}
+.faq details{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.85rem 1.05rem;
+  box-shadow:var(--shadow);transition:border-color .2s
+}
+.faq details[open]{border-color:var(--brand);background:#fbfefe}
+.faq summary{cursor:pointer;font-weight:600;font-size:.96rem;color:var(--ink);list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--brand);font-weight:700;flex:0 0 auto}
+.faq details[open] summary::after{content:"－"}
+.faq details p{margin:.7rem 0 0;color:var(--ink-2);font-size:.9rem}
+
+/* cta */
+.cta-block{
+  background:linear-gradient(120deg,#ffffff 0%,var(--brand-soft) 100%);
+  border:1px solid var(--line);border-radius:20px;padding:clamp(1.4rem,4vw,2.6rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.4rem;align-items:center;box-shadow:var(--shadow)
+}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem}
+.cta-form input{
+  flex:1 1 200px;min-width:0;padding:.6rem .85rem;border:1px solid var(--line);border-radius:10px;font-size:.92rem
+}
+.form-note{font-size:.8rem;color:var(--ink-2);margin-top:.6rem}
+
+/* footer */
+.site-footer{background:#0f2f2d;color:#c7e0de;padding:2.4rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:.95rem;margin-bottom:.7rem}
+.site-footer a{color:#c7e0de}
+.site-footer a:hover{color:#ffe1c2}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.4rem;font-size:.86rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;font-size:.8rem;color:#9dbdba;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#123f3d;color:#fff;padding:.6rem 1.1rem;border-radius:999px;font-size:.86rem;
+  box-shadow:0 10px 30px rgba(0,0,0,.25);opacity:0;pointer-events:none;transition:.24s;z-index:99
+}
+.toast.is-show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(12,38,37,.55);display:none;place-items:center;z-index:100;padding:1rem
+}
+.modal.is-open{display:grid}
+.modal-panel{
+  background:#fff;border-radius:18px;max-width:480px;width:100%;padding:1.4rem;box-shadow:var(--shadow-lg);position:relative
+}
+.modal-panel h3{margin-bottom:.4rem}
+.modal-panel p{font-size:.9rem;color:var(--ink-2)}
+.modal-close{
+  position:absolute;top:.6rem;right:.7rem;border:none;background:var(--brand-soft);border-radius:50%;
+  width:30px;height:30px;font-size:1rem;color:var(--brand-deep);cursor:pointer
+}
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:44px;height:44px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.05rem;cursor:pointer;box-shadow:var(--shadow-lg);
+  opacity:0;pointer-events:none;transition:.24s;z-index:90
+}
+.back-top.is-show{opacity:1;pointer-events:auto}
+.back-top:hover{background:var(--accent)}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+  .split{grid-template-columns:1fr}
+  .cta-block{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .menu-toggle{display:inline-block}
+  .nav{position:absolute;left:0;right:0;top:100%;background:var(--card);border-bottom:1px solid var(--line);display:none;padding:.6rem clamp(1rem,3vw,2rem) 1rem;box-shadow:var(--shadow)}
+  .nav.is-open{display:block}
+  .nav ul{flex-direction:column;gap:.15rem}
+  .nav a{padding:.55rem .7rem}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .board-grid{grid-template-columns:1fr}
+}
+@media (max-width:420px){
+  .hero-stats{grid-template-columns:1fr}
+  .header-inner{padding:.55rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="万花楼论坛 首页">
+      <span class="logo-mark" aria-hidden="true">万</span>
+      <span>万花楼论坛<small>城市生活交流社区</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#boards" class="is-active">热门板块</a></li>
+        <li><a href="#intro">社区是什么</a></li>
+        <li><a href="#numbers">数据一览</a></li>
+        <li><a href="#stories">精选帖</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div>
+        <h1 id="hero-title">万花楼论坛，把一座城的生活装进同一张页面</h1>
+        <p class="hero-lead">万花楼论坛是一个面向城市生活的综合交流社区。这里没有冷冰冰的算法围墙，只有街坊之间真实的经验、耐心的问题与认真的回答。从早起买菜到深夜加班，从周末活动到房租行情，同城话题都能在万花楼论坛找到对应的板块与回应。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#join">注册加入论坛</a>
+          <a class="btn btn-ghost" href="#boards">先逛逛热门板块</a>
+        </div>
+        <div class="hero-stats" aria-label="万花楼论坛概览">
+          <div><b>12.8 万</b><span>累计注册成员</span></div>
+          <div><b>46 个</b><span>常设话题板块</span></div>
+          <div><b>日均 3,200+</b><span>条新帖与回复</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&fit=crop&w=900&q=70" alt="万花楼论坛成员在社区活动上交流讨论的场景" loading="eager" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <section id="boards" aria-labelledby="boards-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">热门板块</span>
+        <h2 id="boards-title">在万花楼论坛，先选一个你关心的入口</h2>
+        <p>每个板块都由长期在线的版主维护，新成员可以直接发帖提问，也可以先搜索关键词看看是否已有同类讨论。下面这些是近期互动最活跃的万花楼论坛板块，你可以用搜索框筛选，或点击标签快速定位。</p>
+      </div>
+
+      <div class="board-tools">
+        <label for="boardSearch" class="sr-only" style="position:absolute;left:-9999px">搜索板块</label>
+        <input class="search-input" id="boardSearch" type="search" placeholder="输入关键词筛选板块，例如：活动、租房、美食、求职" aria-label="搜索板块">
+        <div class="chips" role="group" aria-label="标签筛选">
+          <button class="chip is-active" data-tag="全部" aria-pressed="true">全部</button>
+          <button class="chip" data-tag="生活" aria-pressed="false">生活</button>
+          <button class="chip" data-tag="活动" aria-pressed="false">活动</button>
+          <button class="chip" data-tag="民生" aria-pressed="false">民生</button>
+          <button class="chip" data-tag="兴趣" aria-pressed="false">兴趣</button>
+        </div>
+      </div>
+
+      <div class="board-grid" id="boardGrid">
+
+        <article class="card" data-tag="生活" data-text="同城生活杂谈衣食住行超市菜场">
+          <h3>同城生活杂谈</h3>
+          <div class="meta"><span>版主：老巷口</span><span>今日 268 帖</span></div>
+          <p>柴米油盐、停水停电、哪家修鞋铺还开门，这类细碎的问题在万花楼论坛总能很快得到回复。生活杂谈板块拒绝广告轰炸，鼓励带图带地点的实用分享。</p>
+          <div><span class="tag">生活</span><span class="tag">经验分享</span></div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" type="button" data-count="126">♡ <span>126</span></button>
+            <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="活动" data-text="周末活动聚会徒步读书会市集">
+          <h3>周末活动召集</h3>
+          <div class="meta"><span>版主：周末不宅</span><span>今日 174 帖</span></div>
+          <p>徒步、读书会、旧物市集与亲子手作，组织者会在帖子里写明集合地点、人数上限与费用分摊方式。万花楼论坛的活动帖子按时间自动置顶，方便临行前确认。</p>
+          <div><span class="tag">活动</span><span class="tag">同城集合</span></div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" type="button" data-count="98">♡ <span>98</span></button>
+            <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="民生" data-text="租房购房学区交通医保办理">
+          <h3>租房与安居咨询</h3>
+          <div class="meta"><span>版主：城南小满</span><span>今日 231 帖</span></div>
+          <p>从租金区间到合同条款提醒，从装修避坑到物业沟通，万花楼论坛的安居板块强调信息来源与亲历过程。涉及金额的讨论会由版主提示核对官方渠道。</p>
+          <div><span class="tag">民生</span><span class="tag">租房</span></div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" type="button" data-count="152">♡ <span>152</span></button>
+            <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="生活" data-text="美食探店小吃夜市推荐菜单">
+          <h3>巷子里的美食地图</h3>
+          <div class="meta"><span>版主：一碗汤面</span><span>今日 316 帖</span></div>
+          <p>只推荐自己吃过的店，写清价格区间与点单建议。万花楼论坛的美食板块支持按街区筛选，也欢迎店主本人在帖子下方说明营业时间变化。</p>
+          <div><span class="tag">美食</span><span class="tag">探店</span></div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" type="button" data-count="204">♡ <span>204</span></button>
+            <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="民生" data-text="求职招聘兼职面试简历行业">
+          <h3>求职与职业交流</h3>
+          <div class="meta"><span>版主：南门口小周</span><span>今日 143 帖</span></div>
+          <p>本地企业的面试流程、薪资区间与行业变化，都可以匿名方式提问。万花楼论坛要求招聘帖标明岗位职责与工作地点，禁止收取任何押金或培训费。</p>
+          <div><span class="tag">求职</span><span class="tag">职业</span></div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" type="button" data-count="87">♡ <span>87</span></button>
+            <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="兴趣" data-text="摄影胶片骑行读书手作爱好">
+          <h3>兴趣小组与手作</h3>
+          <div class="meta"><span>版主：慢胶片</span><span>今日 121 帖</span></div>
+          <p>胶片摄影、旧书交换、木工与编织，万花楼论坛为小众爱好留了一块安静的角落。帖子正文支持多图排版，回复区允许直接贴作品图进行交流。</p>
+          <div><span class="tag">兴趣</span><span class="tag">同好</span></div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" type="button" data-count="73">♡ <span>73</span></button>
+            <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="生活" data-text="亲子育儿学校接送家长">
+          <h3>亲子与家长会</h3>
+          <div class="meta"><span>版主：朵朵妈</span><span>今日 159 帖</span></div>
+          <p>幼儿园入园、小学接送路线、社区亲子活动，家长之间互相补充信息。万花楼论坛对涉及未成年人隐私的内容有明确提醒，发布照片前请先确认授权。</p>
+          <div><span class="tag">亲子</span><span class="tag">家长</span></div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" type="button" data-count="119">♡ <span>119</span></button>
+            <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="活动" data-text="志愿公益环保社区服务">
+          <h3>公益与志愿服务</h3>
+          <div class="meta"><span>版主：河堤清道夫</span><span>今日 66 帖</span></div>
+          <p>河道清洁、旧衣回收、社区图书角整理，公益活动信息在这里公示报名方式与集合时间。万花楼论坛会标注每次活动的组织方，方便参与者核验。</p>
+          <div><span class="tag">公益</span><span class="tag">志愿</span></div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" type="button" data-count="54">♡ <span>54</span></button>
+            <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="no-result" id="noResult">没有找到匹配的板块，换个关键词试试，或者在万花楼论坛搜索框里输入更短的词。</p>
+    </div>
+  </section>
+
+  <section id="intro" aria-labelledby="intro-title">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <span class="eyebrow">社区是什么</span>
+          <h2 id="intro-title">万花楼论坛坚持的几件小事</h2>
+          <p>万花楼论坛从一个小型本地讨论区起步，最早只是一群人在交换周末去处与菜市场价格。如今成员遍布城市的各个街区，社区依旧保留着最初的三个原则：帖子里写清时间地点，回复里给出可验证的信息，争论时对事不对人。</p>
+          <p>社区不追求无限扩张，而是希望每个板块都能保持适度的热闹。万花楼论坛的版主由活跃成员自愿担任，任期公开，版务日志对所有人可见。新成员注册后可以通过完成一次自我介绍或回复一个求助帖来解锁更多发帖权限。</p>
+          <ul class="list-clean">
+            <li><strong>实名不强制，责任已明示</strong>：允许使用昵称，但涉及交易与活动召集必须留出可核验的联系方式。</li>
+            <li><strong>信息标注来源</strong>：政策、价格、时间类内容，鼓励附上原文出处或现场照片。</li>
+            <li><strong>拒绝营销灌水</strong>：同一账号在万花楼论坛连续发布广告会被折叠，严重的限制发言。</li>
+            <li><strong>争议冷静期</strong>：争执帖可以申请冻结 24 小时，由版主协调后恢复讨论。</li>
+          </ul>
+        </div>
+        <figure class="figure-frame">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=70" alt="万花楼论坛成员围坐讨论社区议题的场景" loading="lazy" width="900" height="720">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="numbers" class="numbers" aria-labelledby="numbers-title">
+    <div class="wrap">
+      <span class="eyebrow">数据一览</span>
+      <h2 id="numbers-title">万花楼论坛的日常，是可以被看见的</h2>
+      <p style="color:#c9e3e1;max-width:46em">我们按季度公开社区运行数据，包括活跃成员、板块互动与内容处理情况，让每个人的参与都有清晰的反馈。</p>
+      <div class="number-grid">
+        <div class="number-item"><b>12.8 万</b><span>累计注册成员</span></div>
+        <div class="number-item"><b>46 个</b><span>常设话题板块</span></div>
+        <div class="number-item"><b>3,200+</b><span>每日新增帖与回复</span></div>
+        <div class="number-item"><b>97.4%</b><span>求助帖 24 小时内有回应</span></div>
+        <div class="number-item"><b>1,860 场</b><span>年度线下活动召集</span></div>
+        <div class="number-item"><b>58 位</b><span>自愿服务版主</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="stories" aria-labelledby="stories-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">精选帖</span>
+        <h2 id="stories-title">这些帖子，让万花楼论坛有了温度</h2>
+        <p>下面是本周由成员推荐并进入首页的精选内容。点击作者名可以查看作者在站内的活跃情况，复制链接可以分享到其他场合，提醒朋友一起参与讨论。</p>
+      </div>
+
+      <div class="story-grid">
+
+        <article class="story">
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=70" alt="万花楼论坛美食板块成员拍摄的街边小吃摊夜间场景" loading="lazy" width="800" height="500">
+          <div class="story-body">
+            <span class="tag">美食</span>
+            <h3>沿着老护城河，走完了七家开了十年以上的小店</h3>
+            <p>从早上六点的豆浆摊到夜里十一点的馄饨担，这条路线一共走了四个半小时。每家的价格我都记下了，也标明了哪几家只收现金。帖子发出后，评论区补充了三家我没找到的老铺子。</p>
+            <div class="story-foot">
+              <button class="author-btn" data-author="一碗汤面|美食区版主，入驻四年，累计发布探帖 312 篇。" type="button">作者：一碗汤面</button>
+              <span>
+                <button class="icon-btn like-btn" type="button" data-count="46">♡ <span>46</span></button>
+                <button class="link-copy" data-link="#stories" type="button">复制链接</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="story">
+          <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=800&q=70" alt="万花楼论坛周末活动召集帖中的户外徒步队伍合影" loading="lazy" width="800" height="500">
+          <div class="story-body">
+            <span class="tag">活动</span>
+            <h3>第十五次清河岸线徒步：新路线，新补给点</h3>
+            <p>本周集合点改在北堤停车场的入口，全程约九公里，平缓路面适合第一次参加的朋友。请自带饮水，终点附近有社区食堂可以一起用餐，人均三十五元左右。</p>
+            <div class="story-foot">
+              <button class="author-btn" data-author="周末不宅|活动召集区版主，负责户外线路整理与安全提示。" type="button">作者：周末不宅</button>
+              <span>
+                <button class="icon-btn like-btn" type="button" data-count="73">♡ <span>73</span></button>
+                <button class="link-copy" data-link="#stories" type="button">复制链接</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="story">
+          <img src="https://images.unsplash.com/photo-1481277542470-605612bd2d61?auto=format&fit=crop&w=800&q=70" alt="万花楼论坛安居板块中老小区楼道翻新前后的对比照片" loading="lazy" width="800" height="500">
+          <div class="story-body">
+            <span class="tag">民生</span>
+            <h3>楼道翻新记：从第一次业主沟通会到验收</h3>
+            <p>整个流程花了七十多天，中间开过四次会议。我把每次会议的争议点和最终方案都整理成了时间线，也写了如何向街道咨询补贴材料。希望对正在犹豫的老楼住户有点帮助。</p>
+            <div class="story-foot">
+              <button class="author-btn" data-author="城南小满|安居咨询区版主，关注老旧小区改造与租房合同问题。" type="button">作者：城南小满</button>
+              <span>
+                <button class="icon-btn like-btn" type="button" data-count="118">♡ <span>118</span></button>
+                <button class="link-copy" data-link="#stories" type="button">复制链接</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faq-title">第一次使用万花楼论坛，你可能想知道</h2>
+        <p>点击问题即可展开答案。如果这里的说明没有覆盖你的情况，可以在任意板块发帖提问，版主通常会在半天内回复。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>万花楼论坛需要付费才能发帖吗？</summary>
+          <p>不需要。万花楼论坛的基础发帖、回复与图片上传功能全部免费开放。社区不设会员等级收费，也不出售置顶位置。少数需要人数上限的线下活动，由组织者在帖内单独说明费用分摊方式。</p>
+        </details>
+        <details>
+          <summary>刚注册的账号为什么不能立即发布链接？</summary>
+          <p>为了防止广告与钓鱼信息，新账号在完成一次有效回复并通过基础规则答题后，即可解锁链接发布权限。这一过程通常不超过十分钟，规则说明页会把每种触发条件列清楚。</p>
+        </details>
+        <details>
+          <summary>在万花楼论坛被误判灌水，怎么申诉？</summary>
+          <p>每条被折叠的帖子下方都有“申请复核”入口，提交后由另外两位版主交叉判断，一般在二十四小时内给出结果。复核记录会保留在版务日志里，方便成员监督。</p>
+        </details>
+        <details>
+          <summary>社区如何保护发帖者的隐私？</summary>
+          <p>万花楼论坛默认不展示手机号与住址信息，个人资料中的城市与行业为可选填写。涉及交易与活动集合时，建议使用即时通信工具的群组功能，避免在公开帖中直接留下完整联系方式。</p>
+        </details>
+        <details>
+          <summary>可以申请开设新的板块吗？</summary>
+          <p>可以。当某个话题在现有板块内连续两周保持稳定讨论量，且有成员愿意承担维护工作时，可以在版务区提交板块申请，说明话题范围、适宜人群与内容管理方式。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="join-title">
+    <div class="wrap">
+      <div class="cta-block">
+        <div>
+          <span class="eyebrow">加入我们</span>
+          <h2 id="join-title">留下邮箱，领取万花楼论坛新成员指引</h2>
+          <p>我们会发送一份简短的入站指南，包括发帖格式建议、图片压缩技巧、活动报名流程以及各板块版主的介绍。你也可以直接返回热门板块，先读几篇帖子再决定从哪里开始。</p>
+          <form class="cta-form" id="joinForm">
+            <label for="joinEmail" style="position:absolute;left:-9999px">邮箱地址</label>
+            <input id="joinEmail" type="email" placeholder="请输入常用邮箱，例如 name@example.com" required>
+            <button class="btn btn-primary" type="submit">领取指引</button>
+          </form>
+          <p class="form-note" id="joinNote">我们只发送与社区参与相关的内容，可随时回复邮件取消订阅。</p>
+        </div>
+        <figure class="figure-frame" style="margin:0">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=70" alt="万花楼论坛新成员在社区服务中心完成入站引导的场景" loading="lazy" width="800" height="640">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>万花楼论坛</h3>
+        <p style="font-size:.86rem">城市生活交流社区，专注同城话题、生活经验与线下活动。万花楼论坛希望把真实的邻里关系，重新接回到日常对话里。</p>
+      </div>
+      <div>
+        <h3>快速入口</h3>
+        <ul>
+          <li><a href="#boards">热门板块</a></li>
+          <li><a href="#stories">精选帖</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">加入我们</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>社区规则</h3>
+        <ul>
+          <li><a href="#intro">内容原则</a></li>
+          <li><a href="#faq">发帖须知</a></li>
+          <li><a href="#faq">隐私保护</a></li>
+          <li><a href="#faq">版主申请</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与方式</h3>
+        <ul>
+          <li>注册账号并完成引导</li>
+          <li>在对应板块发起讨论</li>
+          <li>报名参加线下活动</li>
+          <li>申请成为版主或召集人</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 万花楼论坛 · 城市生活交流社区</span>
+      <span>内容仅供交流参考，政策与价格请以官方渠道为准</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorModalTitle">
+  <div class="modal-panel">
+    <button class="modal-close" id="authorClose" aria-label="关闭作者信息">×</button>
+    <h3 id="authorModalTitle">作者信息</h3>
+    <p id="authorModalBody"></p>
+  </div>
+</div>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"#website",
+      "name":"万花楼论坛",
+      "url":"https://www.wanhuaulou.example/",
+      "description":"万花楼论坛是面向城市生活的综合交流社区，提供同城话题讨论、生活经验分享、活动召集与便民信息。",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":{"@type":"EntryPoint","urlTemplate":"https://www.wanhuaulou.example/search?q={search_term_string}"},
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "@id":"#organization",
+      "name":"万花楼论坛",
+      "description":"城市生活交流社区，运营 46 个常设话题板块，日均产生三千余条讨论。",
+      "foundingDate":"2019-05-01",
+      "areaServed":"中国大陆",
+      "sameAs":["https://www.wanhuaulou.example/about"]
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"万花楼论坛需要付费才能发帖吗？","acceptedAnswer":{"@type":"Answer","text":"不需要。基础发帖、回复与图片上传功能全部免费开放，社区不设会员等级收费，也不出售置顶位置。"}},
+        {"@type":"Question","name":"刚注册的账号为什么不能立即发布链接？","acceptedAnswer":{"@type":"Answer","text":"为防止广告与钓鱼信息，新账号完成一次有效回复并通过基础规则问答后即可解锁链接发布权限。"}},
+        {"@type":"Question","name":"在万花楼论坛被误判灌水，怎么申诉？","acceptedAnswer":{"@type":"Answer","text":"被折叠帖子下方有申请复核入口，提交后由两位版主交叉判断，一般二十四小时内给出结果。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('is-show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('is-show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var menuToggle = document.getElementById('menuToggle');
+  var mainNav = document.getElementById('mainNav');
+  menuToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('is-open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuToggle.textContent = open ? '菜单 ✕' : '菜单 ☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('is-open');
+      menuToggle.setAttribute('aria-expanded','false');
+      menuToggle.textContent = '菜单 ☰';
+      document.querySelectorAll('.nav a').forEach(function(a){a.classList.remove('is-active');});
+      e.target.classList.add('is-active');
+    }
+  });
+
+  /* 板块搜索 + 标签筛选 */
+  var searchInput = document.getElementById('boardSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#boardGrid .card'));
+  var noResult = document.getElementById('noResult');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var text = (card.getAttribute('data-text') + ' ' + card.textContent).toLowerCase();
+      var okTag = (activeTag === '全部') || (tag === activeTag);
+      var okKw = (!kw) || text.indexOf(kw) !== -1;
+      var show = okTag && okKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.style.display = visible ? 'none' : 'block';
+  }
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-active'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('is-active');
+      chip.setAttribute('aria-pressed','true');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      if(btn.classList.contains('is-liked')){
+        n = Math.max(0, n - 1);
+        btn.classList.remove('is-liked');
+        showToast('已取消点赞');
+      } else {
+        n = n + 1;
+        btn.classList.add('is-liked');
+        showToast('点赞成功，感谢你的支持');
+      }
+      btn.setAttribute('data-count', n);
+      if(span) span.textContent = n;
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.contains('is-saved')){
+        btn.classList.remove('is-saved');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏该板块');
+      } else {
+        btn.classList.add('is-saved');
+        btn.textContent = '★ 已收藏';
+        showToast('已收藏，可在个人中心查看');
+      }
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.link-copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var link = location.origin + location.pathname + (btn.getAttribute('data-link') || '');
+      var done = function(){ showToast('链接已复制，可分享给朋友'); };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(done).catch(function(){ showToast('请手动复制地址栏链接'); });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = link;
+        document.body.appendChild(ta);
+        ta.select();
+        try{ document.execCommand('copy'); done(); }catch(e){ showToast('请手动复制地址栏链接'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* 作者信息弹窗 */
+  var authorModal = document.getElementById('authorModal');
+  var authorTitle = document.getElementById('authorModalTitle');
+  var authorBody = document.getElementById('authorModalBody');
+  var authorClose = document.getElementById('authorClose');
+  document.querySelectorAll('.author-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var raw = btn.getAttribute('data-author') || '社区成员';
+      var parts = raw.split('|');
+      authorTitle.textContent = '作者：' + parts[0];
+      authorBody.textContent = parts[1] || '万花楼论坛活跃成员。';
+      authorModal.classList.add('is-open');
+      authorClose.focus();
+    });
+  });
+  function closeAuthor(){ authorModal.classList.remove('is-open'); }
+  authorClose.addEventListener('click', closeAuthor);
+  authorModal.addEventListener('click', function(e){ if(e.target === authorModal) closeAuthor(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeAuthor(); });
+
+  /* 邮箱表单 */
+  var joinForm = document.getElementById('joinForm');
+  var joinNote = document.getElementById('joinNote');
+  var joinEmail = document.getElementById('joinEmail');
+  joinForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = (joinEmail.value || '').trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val)){
+      joinNote.textContent = '邮箱格式看起来不太对，请检查后重新提交。';
+      joinNote.style.color = '#b34a4a';
+      joinEmail.focus();
+      return;
+    }
+    joinNote.textContent = '已记录 ' + val + '，指引邮件将在 10 分钟内送达。';
+    joinNote.style.color = '#134a48';
+    showToast('提交成功，请注意查收邮件');
+    joinForm.reset();
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ backTop.classList.add('is-show'); }
+    else{ backTop.classList.remove('is-show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+</body>
+</html>
